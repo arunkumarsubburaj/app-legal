@@ -72,7 +72,7 @@
 <li>Your data is stored in storage private to the App. Other apps cannot read it, and it is protected by Android's app sandbox and your phone's own encryption.</li>
 <li>Your PIN is kept in Android's encrypted storage (Keystore).</li>
 <li>The App can be locked with your PIN and optionally your fingerprint or face. After 5 wrong PIN attempts it makes you wait before trying again.</li>
-<li>Backup files you export are encrypted with a separate passphrase you choose (8 or more characters). We cannot recover it. A CSV file is plain text, so keep it safe.</li>
+<li>Backup files you export are encrypted with a separate passphrase you choose (8 or more characters). We cannot recover it. A CSV file or PDF report is not encrypted, so keep it safe.</li>
 <li>No system is perfectly secure. Keep your phone's screen lock on and keep Android up to date.</li>
 </ul>
 <p>If we find a security problem in the App that could put your data at risk, we will release a fix and tell users through the Play Store listing and the App, and tell the authorities as the law requires. Report a concern to the contact below.</p>
@@ -82,7 +82,8 @@
 <p>Exports: from Settings you can create a file on your phone and choose where to send it with the Android share sheet. The App does not upload it anywhere.</p>
 <ul>
 <li>Backup file (.cashflow): encrypted with the backup passphrase you choose when you export. You need that passphrase to restore it, on this phone or another. If you lose it, the backup cannot be opened.</li>
-<li>Excel sheet (CSV file): a plain-text list of your payments for your own records or tax filing. The App asks for your PIN before it makes either file.</li>
+<li>Excel sheet (CSV file): a plain-text list of your payments for your own records or tax filing. The App asks for your PIN before it makes any of these files.</li>
+  <li>PDF report (Saver): a summary of one month, with totals, categories and who you paid. It is not encrypted. The App asks for your PIN before it makes it, and keeps no copy after you share it.</li>
 </ul>
 <p>Google Drive backup (optional, Saver): if you turn it on, the App backs up to your own Google Drive once a month, on the last day, on Wi-Fi. If a monthly backup is due and not done when you open the App, it runs then, on Wi-Fi or mobile data. It also backs up when you turn it on or tap Back up now, over any connection. The backup is encrypted on your phone with a passphrase you choose before it is uploaded; we and Google cannot open it without that passphrase, and we cannot recover it. The passphrase is kept in your phone's encrypted storage so the monthly backup can run. It is stored in the hidden app folder of your Google Drive, which only PaisaView can read, and counts towards your Drive storage. The newest two copies are kept. Beside each file, unencrypted, are the number of payments in it, the date it was for and a random number for this installation. Google also records when it was made. You sign in with Google, and the App keeps your Google account email address on your phone to reach your Drive. We do not receive your address, your files or your passphrase. Google handles them under its own privacy policy. You can turn it off in Settings, Security and data, and delete the copies at the same time. Uninstalling or Reset app does not delete copies already in your Drive; you can remove them in Google Drive's settings, under Manage apps.</p>
 <p>Exports and backups never contain SMS text. A monthly backup reminder is on by default and can be turned off in Settings. If you share a file, what happens to it afterwards is your responsibility.</p>
@@ -100,7 +101,7 @@
 <tr><td>Sentences sent for online help</td><td>Not kept by us.</td></tr>
 <tr><td>Ask chat (your questions and the answers)</td><td>24 hours. Saved encrypted on your phone so you can reopen it, and deleted automatically once older than 24 hours, the next time Ask is opened. The saved chat is not sent anywhere.</td></tr>
 <tr><td>App PIN</td><td>Until you change it, reset the App or uninstall.</td></tr>
-<tr><td>Exported files (.cashflow, CSV)</td><td>Until you delete them. They sit outside the App, so you control them.</td></tr>
+<tr><td>Exported files (.cashflow, CSV, PDF)</td><td>Until you delete them. They sit outside the App, so you control them.</td></tr>
 <tr><td>Android cloud backup</td><td>Not used. The App is excluded from it.</td></tr>
 <tr><td>Google Drive backup copies</td><td>The newest two, until you delete them.</td></tr>
 </table>
