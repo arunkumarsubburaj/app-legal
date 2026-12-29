@@ -14,7 +14,7 @@
 <h2>1. Information we collect</h2>
 <p>PaisaView keeps your information on your phone. There is no account system and no server of ours holds your data, so we do not receive it (online help, if you allow it, is in section 4; the optional Google Drive backup is in section 8). This is what the App handles on your phone:</p>
 <ul>
-<li>SMS messages (only if you allow SMS access): amount, date, merchant or payee name, the payee's UPI ID, reference number, bank name, payment type, a masked account or card number, and the available balance when the message states it. Used to add your transactions for you.</li>
+<li>SMS messages (only if you allow SMS access): amount, date, merchant or payee name, the payee's UPI ID, reference number, bank name, payment type, a masked account or card number, and the available balance when the message states it. Used to add your transactions for you. From a bank message that only states a balance, the balance is kept.</li>
 <li>Payment app notifications (only if you turn this on, only from apps you tick): the same kind of payment details, and the notification text.</li>
 <li>Information you add: manual entries, recurring items (subscriptions, EMIs, insurance, investments, bills), corrections to categories and merchant names, tags and budget limits.</li>
 <li>What you say or ask: voice entries and questions you put to Ask.</li>
@@ -58,11 +58,13 @@
 <li>lock the App with your PIN or biometrics;</li>
 <li>make backups and exports when you ask.</li>
 </ul>
+<p>Home screen widget (Saver): if you add it, it shows your spending, budget and coming bills on your home screen, where anyone looking at your phone can see it. Amounts start hidden until you tap the eye; bill names and due days show.</p>
 <p>All of this happens on your phone, except online help (section 4) if you allow it and Google Drive backup (section 8) if you turn it on. We do not use your information for advertising, profiling, credit scoring or selling.</p>
 
 <h2>6. Disclosure of information</h2>
 <p>We do not sell, lease or trade your information, and we hold no copy of it. There is no one for us to share it with: no server of ours holds it, there are no analytics and no advertising or tracking services. Your SMS data and transactions are never shared with any bank, lender, advertiser or partner.</p>
 <p>Apart from the notes file below and online help (section 4), the only outside pieces involved are Google Play, for the Saver subscription (section 1), Google sign-in and Google Drive if you turn on Drive backup (section 8), and those built into your phone: Android speech recognition (see section 4) and the share sheet you use when you export a file.</p>
+<p>If you choose to update from the What's new message, the App asks Google Play to install the new version.</p>
 <p>When the App starts it may download a small file of notes about coming versions from GitHub Pages. GitHub can see your phone's IP address, as with any website visit. Nothing about you or your transactions is sent.</p>
 <p>Because we hold no copy of your data, we would have nothing to hand over if an authority or court asked. If the law requires us to disclose something we do hold (for example your support emails), we will do only what the law requires.</p>
 
@@ -81,13 +83,14 @@
 <p>Android cloud backup is switched off for this App, so Android does not copy your PaisaView data to your Google account. The only backups are the ones you choose below.</p>
 <p>Exports: from Settings you can create a file on your phone and choose where to send it with the Android share sheet. The App does not upload it anywhere.</p>
 <ul>
-<li>Backup file (.cashflow): encrypted with the backup passphrase you choose when you export. You need that passphrase to restore it, on this phone or another. If you lose it, the backup cannot be opened.</li>
+<li>Backup file (.cashflow, Saver): encrypted with the backup passphrase you choose when you export. You need that passphrase to restore it, on this phone or another. If you lose it, the backup cannot be opened.</li>
 <li>Excel sheet (CSV file): a plain-text list of your payments for your own records or tax filing. The App asks for your PIN before it makes any of these files.</li>
   <li>PDF report (Saver): a summary of one month, with totals, categories and who you paid. It is not encrypted. The App asks for your PIN before it makes it, and keeps no copy after you share it.</li>
 </ul>
 <p>Google Drive backup (optional, Saver): if you turn it on, the App backs up to your own Google Drive once a month, on the last day, on Wi-Fi. If a monthly backup is due and not done when you open the App, it runs then, on Wi-Fi or mobile data. It also backs up when you turn it on or tap Back up now, over any connection. The backup is encrypted on your phone with a passphrase you choose before it is uploaded; we and Google cannot open it without that passphrase, and we cannot recover it. The passphrase is kept in your phone's encrypted storage so the monthly backup can run. It is stored in the hidden app folder of your Google Drive, which only PaisaView can read, and counts towards your Drive storage. The newest two copies are kept. Beside each file, unencrypted, are the number of payments in it, the date it was for and a random number for this installation. Google also records when it was made. You sign in with Google, and the App keeps your Google account email address on your phone to reach your Drive. We do not receive your address, your files or your passphrase. Google handles them under its own privacy policy. You can turn it off in Settings, Security and data, and delete the copies at the same time. Uninstalling or Reset app does not delete copies already in your Drive; you can remove them in Google Drive's settings, under Manage apps.</p>
 <p>Exports and backups never contain SMS text. A monthly backup reminder is on by default and can be turned off in Settings. If you share a file, what happens to it afterwards is your responsibility.</p>
-<p>Restoring: if you switch phones or reinstall the App, your data is not transferred automatically. On the first screen after installing, tap Restore from backup and pick your .cashflow file (you need the passphrase you chose when you made it; backups made by older versions need the PIN you had then). Messages still on the phone are imported again afterwards, for the period you choose.</p>
+<p>Restore needs Saver. If your Saver ends, you must subscribe again to restore a backup.</p>
+<p>Restoring: if you switch phones or reinstall the App, your data is not transferred automatically. On the first screen after installing, tap Restore from backup and pick your .cashflow file or your Google Drive copy (you need the passphrase you chose when you made it; backups made by older versions need the PIN you had then). Messages still on the phone are imported again afterwards, for the period you choose.</p>
 
 <h2>9. Data retention</h2>
 <table>
@@ -104,8 +107,10 @@
 <tr><td>Exported files (.cashflow, CSV, PDF)</td><td>Until you delete them. They sit outside the App, so you control them.</td></tr>
 <tr><td>Android cloud backup</td><td>Not used. The App is excluded from it.</td></tr>
 <tr><td>Google Drive backup copies</td><td>The newest two, until you delete them.</td></tr>
+<tr><td>Support and feedback emails you send us</td><td>Up to 2 years.</td></tr>
+<tr><td>Google Play order records for Saver</td><td>As long as tax law requires.</td></tr>
 </table>
-<p>We keep no copy of your data, so there is no retention on our side. The periods above apply only on your phone.</p>
+<p>We keep no copy of your app data. Apart from the emails and order records above, these periods apply on your phone.</p>
 
 <h2>10. Data deletion</h2>
 <ul>
@@ -127,7 +132,7 @@
 <p>PaisaView records and summarises what your messages say. It does not make payments, hold money, give loans or give financial advice. Amounts come from your messages and may be wrong or missing; check important figures with your bank.</p>
 
 <h2>13. Changes to this policy</h2>
-<p>We may update this policy. The effective date above is the current version. If the App changes how it handles data, we will update this policy before the change reaches you, and tell you in the App. If a change needs your consent, the App will ask again.</p>
+<p>We may update this policy. The effective date above is the current version. If the App changes how it handles data, we will update this policy before the change reaches you, and say so in What's new in the App or on the Play Store listing.</p>
 
 <h2>14. Governing law</h2>
 <p>This policy is governed by the laws of India, including the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023.</p>
