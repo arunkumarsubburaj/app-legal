@@ -3,29 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CashFlow Privacy Policy</title>
+<title>PaisaView Privacy Policy</title>
 <style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:0 auto;padding:24px;color:#1b1b21}h1,h2{line-height:1.3}h2{margin-top:1.8em}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:6px 8px;text-align:left;vertical-align:top;font-size:15px}</style>
 </head>
 <body>
-<h1>CashFlow Privacy Policy</h1>
-<p>Effective date: 23 December 2026<br>Applies to: the CashFlow Android app</p>
-<p>CashFlow ("the app", "we") is published by ASM App Studio. It is a personal finance app that finds your bank, card, UPI and wallet transactions in your SMS messages, and helps you track income, spending, bills and recurring payments. This policy explains what the app reads, what it stores, who can see it, how it is protected and how you can delete it. By using the app you agree to this policy.</p>
+<h1>PaisaView Privacy Policy</h1>
+<p>Effective date: 29 December 2026<br>Applies to: the PaisaView Android app</p>
+<p>PaisaView ("the app", "we") is published by ASM App Studio. It is a personal finance app that finds your bank, card, UPI and wallet transactions in your SMS messages (and, if you turn it on, in the notifications of payment apps you choose), and helps you track income, spending, bills and recurring payments. This policy explains what the app reads, what it stores, who can see it, how it is protected and how you can delete it. By using the app you agree to this policy.</p>
 
 <h2>1. Information we collect</h2>
-<p>CashFlow keeps your information on your phone. There is no account system and no server holds your data, so we do not receive it (online help, if you allow it, is in section 4). This is what the App handles on your phone:</p>
+<p>PaisaView keeps your information on your phone. There is no account system and no server of ours holds your data, so we do not receive it (online help, if you allow it, is in section 4; the optional Google Drive backup is in section 8). This is what the App handles on your phone:</p>
 <ul>
 <li>SMS messages (only if you allow SMS access): amount, date, merchant or payee name, the payee's UPI ID, reference number, bank name, payment type, a masked account or card number, and the available balance when the message states it. Used to add your transactions for you.</li>
+<li>Payment app notifications (only if you turn this on, only from apps you tick): the same kind of payment details, and the notification text.</li>
 <li>Information you add: manual entries, recurring items (subscriptions, EMIs, insurance, investments, bills), corrections to categories and merchant names, tags and budget limits.</li>
 <li>What you say or ask: voice entries and questions you put to Ask.</li>
 <li>App PIN, and your settings and preferences.</li>
 </ul>
-<p>Device and usage: we do not collect your device model, OS version, advertising ID, location, contacts, photos, files or call history, and the App has no analytics or crash-reporting service.</p>
-<p>We never ask for your name, phone number, email address, date of birth, PAN, Aadhaar, or any bank login, card number, CVV or OTP.</p>
+<p>Saver subscription: If you subscribe to Saver, Google Play handles the payment; the App never sees your card, UPI or bank details. The App asks Google Play whether your account has Saver and remembers the answer on your phone. As the seller, we receive order records from Google Play, such as the order number, date, price and country, and use them only for accounts, tax and support.</p>
+<p>Device and usage: we do not collect your advertising ID, location, contacts, photos, files or call history, and the App has no analytics or crash-reporting service. A feedback email you start from the App is filled in with the App version and your phone model and Android version; you can delete them before sending.</p>
+<p>We never ask for your phone number, date of birth, PAN, Aadhaar, or any bank login, card number, CVV or OTP. A first name in Settings is optional: it is used to greet you, is kept on your phone and included in your backups. We do not ask for your email address; only if you turn on Google Drive backup does the App keep the address of the Google account you pick, on your phone (section 8).</p>
 
 <h2>2. App permissions</h2>
 <table>
 <tr><th>Permission</th><th>Used for</th><th>Required?</th></tr>
 <tr><td>Read SMS, Receive SMS</td><td>Find transaction messages, old and new, including while the App is closed</td><td>Optional. Without it you add transactions by hand</td></tr>
+<tr><td>Notification access</td><td>Record payments from payment app notifications</td><td>Optional, off until you turn it on</td></tr>
 <tr><td>Notifications</td><td>Bill reminders, transaction and budget alerts, daily and monthly summaries, backup reminder</td><td>Optional</td></tr>
 <tr><td>Microphone</td><td>Voice entry, only when you tap the microphone</td><td>Optional, asked when you first use voice</td></tr>
 <tr><td>Biometrics (fingerprint or face)</td><td>Optional unlock. Android checks it; the App never sees it</td><td>Optional</td></tr>
@@ -34,14 +37,16 @@
 <p>The App does not ask for camera, location, contacts or storage permission. You can change any permission at any time in Android settings.</p>
 
 <h2>3. SMS messages</h2>
-<p>If you allow SMS access, CashFlow reads your past messages (for the period you choose when you set up: 30 days, 6 months, 1 year or all), and new messages as they arrive, including while the App is closed. It looks for messages from banks, card issuers, UPI apps and wallets that describe a transaction. Messages from individuals and all other messages are never stored. Messages that look like one-time passwords, offers or failed payments are not turned into transactions.</p>
+<p>If you allow SMS access, PaisaView reads your past messages (for the period you choose when you set up: 30 days, 6 months, 1 year or all), and new messages as they arrive, including while the App is closed. It looks for messages from banks, card issuers, UPI apps and wallets that describe a transaction. Messages from individuals and all other messages are never stored. Messages that look like one-time passwords, offers or failed payments are not turned into transactions.</p>
 <p>For each transaction message the App keeps the details listed in section 1, a short record (sender, time, a fingerprint of the text and what was done with it) so the same message is never imported twice, and the message text for a limited time (see Data retention). Messages the App is unsure about wait in a review list until you confirm or dismiss them.</p>
-<p>SMS content, and anything worked out from it, stays on your phone. It is never sold, never shared with anyone, never used for advertising, credit scoring, lending decisions or debt recovery, and never used for any purpose other than showing you your own transactions, reminders and reports. SMS access is optional and you can turn it off at any time in Android settings.</p>
+<p>SMS messages are read and kept on your phone, and their text is never uploaded. The payments worked out from them leave your phone only inside the encrypted backup to your own Google Drive, if you turn that on (section 8). It is never sold, never shared with anyone, never used for advertising, credit scoring, lending decisions or debt recovery, and never used for any purpose other than showing you your own transactions, reminders and reports. SMS access is optional and you can turn it off at any time in Android settings.</p>
+
+<p>Payment app notifications (optional, off until you turn it on): you can let PaisaView read the notifications of the payment apps you tick (such as PhonePe, Google Pay or Paytm), so that a payment is recorded even without a bank SMS. Android gives this access to all notifications; PaisaView checks which app sent each one and ignores every app you have not ticked without reading it. From the ticked apps it uses only notifications that look like a payment, including while the App is closed, and keeps only those that are completed payments. The notification text stays on your phone and is removed after 90 days; the payments are also in your Google Drive backup if you turn that on. None of it is sold, shared or used for advertising. You can turn this off in Settings, Messages, or in Android's notification access settings.</p>
 
 <h2>4. Voice and Ask</h2>
 <p>Voice: the microphone is used only when you tap the microphone button, to speak a transaction or a question. Speech is turned into text by your phone's own speech recognition service. The App asks for on-device recognition; on some phones that service may process audio online under its provider's privacy policy. The App does not save the audio.</p>
 <p>Ask: the Ask feature answers questions about your own spending. It runs on your phone using a small model bundled with the App. Your questions and your data are not sent to us or to anyone else, except through online help below if you allow it. The chat is saved on your phone, encrypted, for 24 hours so you can reopen it, and is then deleted automatically.</p>
-<p>Online help (optional, off until you allow it): to understand your words, the App sends the sentence you type or speak in quick fill, or a question in Ask that it cannot read, to an AI model run by Cloudflare, through a small service of ours. Your category names go with it, and quick fill also sends today's date. Your transactions, totals and SMS messages are not sent, so leave out of the sentence anything you do not want to send. Our service stores nothing and keeps no record of the text; Cloudflare says it does not keep it or train its models on it. Cloudflare receives your IP address, which is also used briefly to stop misuse, and may process the request outside India. AI can be wrong, so check what it fills. You can turn online help off in Settings, Appearance.</p>
+<p>Online help (optional, off until you allow it): to understand your words, the App sends the sentence you type or speak in quick fill, or a question in Ask that it cannot read, to an AI model run by Cloudflare, through a small service of ours. Your category names go with it, and quick fill also sends today's date. Your transactions, totals and SMS messages are not sent, so leave out of the sentence anything you do not want to send. Our service stores nothing and keeps no record of the text; Cloudflare says it does not keep it or train its models on it. Cloudflare receives your IP address, which is also used briefly to stop misuse, and may process the request outside India. AI can be wrong, so check what it fills. You can turn online help off in Settings, Ask.</p>
 
 <h2>5. Use of information</h2>
 <p>We use the information on your phone only to:</p>
@@ -53,17 +58,17 @@
 <li>lock the App with your PIN or biometrics;</li>
 <li>make backups and exports when you ask.</li>
 </ul>
-<p>All of this happens on your phone, except online help (section 4) if you allow it. We do not use your information for advertising, profiling, credit scoring or selling.</p>
+<p>All of this happens on your phone, except online help (section 4) if you allow it and Google Drive backup (section 8) if you turn it on. We do not use your information for advertising, profiling, credit scoring or selling.</p>
 
 <h2>6. Disclosure of information</h2>
 <p>We do not sell, lease or trade your information, and we hold no copy of it. There is no one for us to share it with: no server of ours holds it, there are no analytics and no advertising or tracking services. Your SMS data and transactions are never shared with any bank, lender, advertiser or partner.</p>
-<p>Apart from the notes file below and online help (section 4), the only outside pieces involved are those built into your phone: Android speech recognition (see section 4) and the share sheet you use when you export a file.</p>
+<p>Apart from the notes file below and online help (section 4), the only outside pieces involved are Google Play, for the Saver subscription (section 1), Google sign-in and Google Drive if you turn on Drive backup (section 8), and those built into your phone: Android speech recognition (see section 4) and the share sheet you use when you export a file.</p>
 <p>When the App starts it may download a small file of notes about coming versions from GitHub Pages. GitHub can see your phone's IP address, as with any website visit. Nothing about you or your transactions is sent.</p>
 <p>Because we hold no copy of your data, we would have nothing to hand over if an authority or court asked. If the law requires us to disclose something we do hold (for example your support emails), we will do only what the law requires.</p>
 
 <h2>7. Security</h2>
 <ul>
-<li>No server holds your data, so nothing is held by us that could leak.</li>
+<li>No server of ours holds your data, so nothing is held by us that could leak.</li>
 <li>Your data is stored in storage private to the App. Other apps cannot read it, and it is protected by Android's app sandbox and your phone's own encryption.</li>
 <li>Your PIN is kept in Android's encrypted storage (Keystore).</li>
 <li>The App can be locked with your PIN and optionally your fingerprint or face. After 5 wrong PIN attempts it makes you wait before trying again.</li>
@@ -73,20 +78,21 @@
 <p>If we find a security problem in the App that could put your data at risk, we will release a fix and tell users through the Play Store listing and the App, and tell the authorities as the law requires. Report a concern to the contact below.</p>
 
 <h2>8. Backups, exports and restoring</h2>
-<p>Android cloud backup is switched off for this App, so Android does not copy your CashFlow data to your Google account. The only backups are the files you create yourself below.</p>
+<p>Android cloud backup is switched off for this App, so Android does not copy your PaisaView data to your Google account. The only backups are the ones you choose below.</p>
 <p>Exports: from Settings you can create a file on your phone and choose where to send it with the Android share sheet. The App does not upload it anywhere.</p>
 <ul>
 <li>Backup file (.cashflow): encrypted with the backup passphrase you choose when you export. You need that passphrase to restore it, on this phone or another. If you lose it, the backup cannot be opened.</li>
-<li>CSV file: a plain-text spreadsheet of your transactions for your own records or tax filing. The App asks for your PIN before it makes either file.</li>
+<li>Excel sheet (CSV file): a plain-text list of your payments for your own records or tax filing. The App asks for your PIN before it makes either file.</li>
 </ul>
-<p>Exports never contain SMS text. A monthly backup reminder is on by default and can be turned off in Settings. If you share a file, what happens to it afterwards is your responsibility.</p>
+<p>Google Drive backup (optional, Saver): if you turn it on, the App backs up to your own Google Drive once a month, on the last day, on Wi-Fi. If a monthly backup is due and not done when you open the App, it runs then, on Wi-Fi or mobile data. It also backs up when you turn it on or tap Back up now, over any connection. The backup is encrypted on your phone with a passphrase you choose before it is uploaded; we and Google cannot open it without that passphrase, and we cannot recover it. The passphrase is kept in your phone's encrypted storage so the monthly backup can run. It is stored in the hidden app folder of your Google Drive, which only PaisaView can read, and counts towards your Drive storage. The newest two copies are kept. Beside each file, unencrypted, are the number of payments in it, the date it was for and a random number for this installation. Google also records when it was made. You sign in with Google, and the App keeps your Google account email address on your phone to reach your Drive. We do not receive your address, your files or your passphrase. Google handles them under its own privacy policy. You can turn it off in Settings, Security and data, and delete the copies at the same time. Uninstalling or Reset app does not delete copies already in your Drive; you can remove them in Google Drive's settings, under Manage apps.</p>
+<p>Exports and backups never contain SMS text. A monthly backup reminder is on by default and can be turned off in Settings. If you share a file, what happens to it afterwards is your responsibility.</p>
 <p>Restoring: if you switch phones or reinstall the App, your data is not transferred automatically. On the first screen after installing, tap Restore from backup and pick your .cashflow file (you need the passphrase you chose when you made it; backups made by older versions need the PIN you had then). Messages still on the phone are imported again afterwards, for the period you choose.</p>
 
 <h2>9. Data retention</h2>
 <table>
 <tr><th>Data</th><th>How long it is kept</th></tr>
 <tr><td>Transactions, recurring entries, categories, settings</td><td>Until you delete them (Delete old data, Reset app, or uninstall). The App never removes them by itself.</td></tr>
-<tr><td>Full text of a transaction message</td><td>90 days, then removed the next time you open the App. Only the sender name stays.</td></tr>
+<tr><td>Full text of a transaction message or payment notification</td><td>90 days, then removed the next time you open the App. Only the sender name stays.</td></tr>
 <tr><td>Messages waiting in the review list</td><td>Until you confirm or dismiss them.</td></tr>
 <tr><td>Import record (sender, time, fingerprint, outcome)</td><td>Up to 400 days, then removed. Records for messages still waiting for review, and your confirm or dismiss answers, are kept.</td></tr>
 <tr><td>Messages that are not transactions</td><td>Not stored.</td></tr>
@@ -96,26 +102,28 @@
 <tr><td>App PIN</td><td>Until you change it, reset the App or uninstall.</td></tr>
 <tr><td>Exported files (.cashflow, CSV)</td><td>Until you delete them. They sit outside the App, so you control them.</td></tr>
 <tr><td>Android cloud backup</td><td>Not used. The App is excluded from it.</td></tr>
+<tr><td>Google Drive backup copies</td><td>The newest two, until you delete them.</td></tr>
 </table>
 <p>We keep no copy of your data, so there is no retention on our side. The periods above apply only on your phone.</p>
 
 <h2>10. Data deletion</h2>
 <ul>
-<li>Settings, Backup and data, Delete old data: permanently deletes transactions and payment records before a date you choose.</li>
-<li>Settings, Backup and data, Reset app: permanently deletes all your data and returns the App to its first-run state.</li>
+<li>Settings, Security and data, Delete old data: permanently deletes transactions and payment records before a date you choose.</li>
+<li>Settings, Security and data, Reset app: permanently deletes all your data and returns the App to its first-run state.</li>
 <li>Uninstalling the App removes its data from your phone.</li>
 <li>Deleting cannot be undone, except from a backup you made earlier.</li>
-<li>The original message also stays in the inbox of your messaging app; CashFlow never changes or deletes your messages.</li>
+<li>Google Drive backup copies are not deleted by these. Turn Drive backup off with the delete option, or remove them in Google Drive.</li>
+<li>The original message also stays in the inbox of your messaging app; PaisaView never changes or deletes your messages.</li>
 </ul>
 <p>Because we hold no copy of your data, there is nothing for us to delete on request. You can delete everything yourself, at any time, in the App.</p>
 
 <h2>11. Consent notice</h2>
-<p>We process your information with your consent, in line with India's Digital Personal Data Protection Act, 2023. Consent is asked separately for SMS access, notifications, the microphone and online help, and each request says what it is for. You can withdraw consent at any time, as easily as you gave it, by turning off the permission in Android settings, or online help in the App's Settings. Withdrawal does not affect what was already processed; what was already imported stays until you delete it.</p>
-<p>Because your data is only on your phone, you can see, correct and delete it inside the App without asking us. If you have a concern about how your data is handled, write to us at the contact below; we aim to reply within 30 days. If it stays unresolved, you may complain to the Data Protection Board of India.</p>
-<p>CashFlow is for people aged 18 and over. We do not knowingly collect data from children.</p>
+<p>We process your information with your consent, in line with India's Digital Personal Data Protection Act, 2023. Consent is asked separately for SMS access, payment app notifications, notifications, the microphone, online help and Google Drive backup, and each request says what it is for. You can withdraw consent at any time, as easily as you gave it, by turning off the permission in Android settings, or online help in the App's Settings. Withdrawal does not affect what was already processed; what was already imported stays until you delete it.</p>
+<p>You can see, correct and delete your data inside the App without asking us. If you have a concern about how your data is handled, write to us at the contact below; we aim to reply within 30 days. If it stays unresolved, you may complain to the Data Protection Board of India.</p>
+<p>PaisaView is for people aged 18 and over. We do not knowingly collect data from children.</p>
 
 <h2>12. Not financial advice</h2>
-<p>CashFlow records and summarises what your messages say. It does not make payments, hold money, give loans or give financial advice. Amounts come from your messages and may be wrong or missing; check important figures with your bank.</p>
+<p>PaisaView records and summarises what your messages say. It does not make payments, hold money, give loans or give financial advice. Amounts come from your messages and may be wrong or missing; check important figures with your bank.</p>
 
 <h2>13. Changes to this policy</h2>
 <p>We may update this policy. The effective date above is the current version. If the App changes how it handles data, we will update this policy before the change reaches you, and tell you in the App. If a change needs your consent, the App will ask again.</p>
